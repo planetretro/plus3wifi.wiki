@@ -1,10 +1,10 @@
 <img width="150" src="https://planet-retro.co.uk/images/logo.svg"/>
 
-# ZX Spectrum +2A/+3 WiFi Card
+# ZX Spectrum +2A/+3 WiFi Card - User Manual
 
 **Please read these instructions before attempting to connect or use the +3WiFi card!**
 
-**Warning! Never plug in or remove the WiFi card while the machine is powered on! Doing so we most likely damage your computer and the card itself. You have been warned! We accept no repsonsibility for any damage caused to your machine caused by removing / inserting the card with power applied, or inserting the card upside down, or anything else silly.**
+**Warning! Never plug in or remove the WiFi card while the machine is powered on! Doing so we most likely damage your computer and the card itself. You have been warned! We accept no responsibility for any damage caused to your machine caused by removing / inserting the card with power applied, or inserting the card upside down, or anything else silly.**
 
 ## Congratulations!
 

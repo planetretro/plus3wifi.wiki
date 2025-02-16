@@ -94,10 +94,9 @@ The debug tool should always be run initially after setting up a new card, as it
 
 Some pointers for using the debug tool:
 
-* There will be a few seconds delay between the program loading and anything happening where the screen is totally black, don't worry, this is normal (we need to wait for the disk to spin down for a few seconds)
-* The first text you see should be 'AT+RST' - this is the reset command being sent to the card. Again, this will take a few seconds to run.
+* The first text you see should be 'AT+RST' - this is the reset command being sent to the card. There will be a one second delay after this.
 * After that things should happen quite quickly - you'll see border flashes to indicate we're talking to the card, as well as debug text appearing on the screen showing what commands we're sending.
-* The next delay will be when we send your SSID and password to the card, as it needs to join the network and be assigned an IP address
+* There will be another short delay after we send the SSID and password to the card, as it needs to join the network and be assigned an IP address
 * If the process stops at any point with a black or red border, please double check your SSID and password are correct and try the 'WiFi Config' option again, if the problem persists, please take a photo of the debug output and send it to us (feel free to blur out your WiFi details).
 
 If an application (uGophy or the debug tool) freezes with a static border colour, this can also be used to help diagnose any potential issues:

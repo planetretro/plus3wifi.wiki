@@ -30,13 +30,13 @@ If you do not have a Gotek (or other) floppy emulator, you'll need to purchase a
 
 ## Getting set up
 
+**Important: If using USB power to power the WiFi card (which is the default if you've not modded your Spectrum to power the card from the printer port edge connector) you should always 1) power on the Spectrum first, then 2) power on the WiFi card. The blue LED on the card should flash briefly when initially powered on. No damage will occur from powering the card first, then the Spectrum, but it will not start up correctly and will not connect to WiFi.**
+
 The +3WiFi card connects to the printer port of your Spectrum +2A/+3. Ensure your computer is switched off, and gently push the card socket on to the printer port edge connector until it's fully home. The WiFi adapter, jumpers and other components should be facing you (i.e. component + silk screen / writing face up).
 
 The WiFi card is powered by an external USB cable, or via the printer port, with an internal modification to the Spectrum. Jumper J1 sets where the power comes from. When the jumper is set towards the USB port (i.e. pins 1 and 2 connected together), the card is powered via the USB socket. When the jumper is set closest to the Spectrum (pins 2 and 3 connected together), the card is powered via the ZX Spectrum itself.
 
 The card is shipped with J1 pins 1 and 2 connected, i.e. USB port powered.
-
-If using USB power you should 1) Power on the Spectrum first, then 2) power on the WiFi card. The card LED should flash briefly when initially powered on.
 
 **Note: Powering the card directly from the +2A/+3 printer port edge connector requires a wire to be soldered inside the Spectrum to bring 5v out to the port. Without this modification, the card must be powered via a USB cable. See below for more information.**
 

@@ -1,4 +1,4 @@
-<img width="150" src="https://planet-retro.co.uk/images/logo.svg"/>
+<img width="150" src="https://staging.planet-retro.co.uk/images/logo.svg"/>
 
 # ZX Spectrum +2A/+3 WiFi Card - User Manual
 

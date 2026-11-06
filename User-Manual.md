@@ -43,7 +43,7 @@ The card is shipped with J1 pins 1 and 2 connected, i.e. USB port powered.
 
 ## Configuring the card
 
-If you did not order the WiFi set up + software disk along with your WiFi card, you'll need to download a disk image and either write it to a real disk, or use a Gotek (or similar) floppy emulator to set up the card. The latest disk image can be downloaded from https://planet-retro.co.uk/p3wifi/release.dsk.
+If you did not order the WiFi set up + software disk along with your WiFi card, you'll need to download a disk image and either write it to a real disk, or use a Gotek (or similar) floppy emulator to set up the card. The latest disk image can be downloaded from [here](https://github.com/planetretro/plus3wifi/raw/refs/heads/main/build/release.dsk).
 
 Once you have the disk or image available, use the Loader option from the Spectrum main menu if using drive A, or, if using drive B, drop in to +3 BASIC and run:
 
